@@ -8,7 +8,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY . /app
 
 # Set environment variable
-ENV API_URL=http://13.201.66.39:8084
+ENV API_URL=http://13.233.207.31:8084
 
 EXPOSE 8501
 
