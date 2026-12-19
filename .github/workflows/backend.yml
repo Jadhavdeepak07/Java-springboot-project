@@ -114,7 +114,7 @@ jobs:
           key: ${{ secrets.EC2_KEY }}
           script: |
             for i in {1..12}; do
-              HEALTH=$(curl -s http://13.201.66.39:8084/actuator/health || true)
+              HEALTH=$(curl -s http://13.201.42.69:8084/actuator/health || true)
               echo "$HEALTH"
 
               if echo "$HEALTH" | grep -q '"status":"UP"'; then
